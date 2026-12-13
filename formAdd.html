@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Ajouter une personne</title>
+    <link rel="stylesheet" href="/static/style.css">
+</head>
+<body>
+    <h1>Ajouter une personne</h1>
+    <div id="form_container">
+        <!-- Envoi des données avec POST (slides 121 et 131) -->
+        <form action="/addPerson" method="POST">
+            <div class="form_group">
+                <label class="form_label" for="form_nom">Nom:</label>
+                <input type="text" id="form_nom" name="nom" class="form_field">
+            </div>
+            <div class="form_group">
+                <label class="form_label" for="form_prenom">Prénom:</label>
+                <input type="text" id="form_prenom" name="prenom" class="form_field">
+            </div>
+            <div class="form_group">
+                <label class="form_label" for="form_points">Points:</label>
+                <input type="number" id="form_points" name="points" class="form_field">
+            </div>
+            <button type="submit" class="btn-add">Ajouter</button>
+            <a class="btn-del" href="/">Annuler</a>
+        </form>
+    </div>
+</body>
+</html>

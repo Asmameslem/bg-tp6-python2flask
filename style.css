@@ -1,0 +1,63 @@
+body {
+    font-family: Arial, sans-serif;
+    margin: 30px;
+}
+h1 {
+    text-align: center;
+}
+#form_container {
+    width: 80%;
+    margin: auto;
+}
+table {
+    width: 100%;
+    border-collapse: collapse;
+}
+th {
+    background-color: #087eae;
+    color: white;
+}
+th, td {
+    border: 1px solid #ddd;
+    padding: 10px;
+    text-align: center;
+}
+#container_summary {
+    display: flex;
+    justify-content: space-between;
+    background-color: #eeeeee;
+    padding: 5px 10px;
+}
+#container_btn {
+    display: flex;
+    justify-content: flex-end;
+    gap: 10px;
+    margin-top: 10px;
+}
+.btn-add, .btn-del, .btn-consol {
+    display: inline-block;
+    padding: 8px 12px;
+    color: white;
+    text-decoration: none;
+    border: none;
+    cursor: pointer;
+}
+.btn-add {
+    background-color: green;
+}
+.btn-del {
+    background-color: red;
+}
+.btn-consol {
+    background-color: #b58b00;
+}
+.form_group {
+    margin-bottom: 15px;
+}
+.form_label {
+    display: inline-block;
+    width: 80px;
+}
+.form_field {
+    padding: 5px;
+}

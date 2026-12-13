@@ -1,0 +1,21 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Supprimer une personne</title>
+    <link rel="stylesheet" href="/static/style.css">
+</head>
+<body>
+    <h1>Supprimer une personne</h1>
+    <div id="form_container">
+        <!-- Envoi des données avec POST (slides 121 et 131) -->
+        <form action="/deletePerson" method="POST">
+            <div class="form_group">
+                <label class="form_label" for="form_id">ID:</label>
+                <input type="number" id="form_id" name="id" class="form_field">
+            </div>
+            <button type="submit" class="btn-del">Supprimer</button>
+            <a class="btn-add" href="/">Annuler</a>
+        </form>
+    </div>
+</body>
+</html>

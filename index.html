@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Gestion des personnes</title>
+    <link rel="stylesheet" href="/static/style.css">
+</head>
+<body>
+    <h1>Gestion des personnes</h1>
+    <div id="form_container">
+        <table>
+            <tr>
+                <th>N°</th>
+                <th>Nom</th>
+                <th>Prénom</th>
+                <th>Points</th>
+            </tr>
+            <!-- Boucle Jinja pour afficher les personnes (slide 140) -->
+            {% for personne in persons %}
+            <tr>
+                <td>{{ loop.index }}</td>
+                <td>{{ personne["nom"] }}</td>
+                <td>{{ personne["prenom"] }}</td>
+                <td>{{ personne["points"] }}</td>
+            </tr>
+            {% endfor %}
+        </table>
+        <div id="container_summary">
+            <p id="p1">{{ lignes }} ligne(s)</p>
+            <p id="p3">Total point(s)= {{ points }}</p>
+        </div>
+        <div id="container_btn">
+            <a class="btn-consol" href="/dataJson">Console Tableau</a>
+            <a class="btn-del" href="/formDelete">Supprimer</a>
+            <a class="btn-add" href="/formAdd">Ajouter</a>
+        </div>
+    </div>
+</body>
+</html>
